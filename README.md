@@ -1,5 +1,6 @@
 # AI-Health-Chatbot-Web-integration
 AI-Health-Chatbot 🌐💡
+![image alt](https://github.com/JosetinaTreaslin/medi-chatbot-/blob/main/static/images/bot.png)
 
 Ever wondered if Artificial Intelligence can act like a doctor? 🤔 In this project, I built an AI-powered Healthcare Chatbot that predicts diseases from your symptoms using Machine Learning in Python, and I integrated it with a web interface so anyone can interact with it online! 🚑💻
 
