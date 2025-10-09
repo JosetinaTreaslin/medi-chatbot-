@@ -1,4 +1,4 @@
-# 🧠 AI Health Chatbot Web Integration 🌐💡
+# AI Health Chatbot Web Integration 🌐💡
 
 
 ![image alt](https://github.com/JosetinaTreaslin/medi-chatbot-/blob/main/static/images/bot.png)
@@ -28,9 +28,10 @@ An AI-powered healthcare chatbot that predicts diseases from user symptoms using
 
 Open your terminal and run:
 
- **set FLASK_APP=app.py
- **set FLASK_ENV=development
- **flask run
+```bash
+ set FLASK_APP=app.py
+ set FLASK_ENV=development
+ flask run
 
 Then open your browser and visit:
 👉 http://127.0.0.1:5000/
