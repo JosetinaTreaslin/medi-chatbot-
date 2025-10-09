@@ -1,45 +1,34 @@
-# AI-Health-Chatbot-Web-integration
-AI-Health-Chatbot 🌐💡
+# 🧠 AI Health Chatbot Web Integration 🌐💡
+
+An AI-powered healthcare chatbot that predicts diseases from user symptoms using **Machine Learning** and **NLP**, integrated with a web interface for real-time interaction.
+
 ![image alt](https://github.com/JosetinaTreaslin/medi-chatbot-/blob/main/static/images/bot.png)
 
-Ever wondered if Artificial Intelligence can act like a doctor? 🤔 In this project, I built an AI-powered Healthcare Chatbot that predicts diseases from your symptoms using Machine Learning in Python, and I integrated it with a web interface so anyone can interact with it online! 🚑💻
-
-Here’s what you’ll see in this end-to-end project:
-✅ Symptom extraction with NLP – understand what the user inputs
-✅ Training a Machine Learning model – Random Forest Classifier for disease prediction
-✅ Interactive chatbot interface – asks follow-up questions dynamically
-✅ Disease prediction with confidence scores – know how likely a disease is
-✅ Health tips, precautions, and motivational advice – for a complete experience
-✅ Web integration – deploy your AI solution for real-time interactions
-
-✨ Learning outcomes:
-
-Collect, clean, and preprocess medical datasets
-
-Train ML models for symptom-based disease detection
-
-Build a chatbot that interacts like a real healthcare assistant
-
-Deploy your AI model through a simple web interface for user access
-
-📌 Technologies & Tools Used:
-Python | Scikit-learn | Pandas | NLP | Flask / Streamlit | HTML/CSS | Machine Learning
-
-💬 Perfect for beginners, students, and ML enthusiasts who want to see a full project from scratch. By the end, you’ll have a working AI chatbot deployed on the web, ready to impress in your portfolio.
-
-🔔 Subscribe: @souvikchai for more AI, ML, and Python projects
-📢 Share: Tag your friends interested in Healthcare AI & Data Science!
-
-Open http://127.0.0.1:5000/ in your browser.
+## 🚀 Features
+✅ **Symptom Extraction with NLP** – Understands user input naturally  
+✅ **Disease Prediction Model** – Built using Random Forest Classifier  
+✅ **Interactive Chatbot Interface** – Asks follow-up questions dynamically  
+✅ **Confidence Scores** – Shows how likely each disease is  
+✅ **Health Tips & Precautions** – Offers useful guidance and motivation  
+✅ **Web Integration** – Seamless Flask/Streamlit-based web deployment  
 
 
+## 🛠️ Technologies Used
+- Python  
+- Scikit-learn  
+- Pandas  
+- NLP  
+- Flask / Streamlit  
+- HTML / CSS  
+- Machine Learning  
 
-On running the app.py file if nothing happens try this:
+## ▶️ Run the Project
 
+Open your terminal and run:
 
 set FLASK_APP=app.py
-
 set FLASK_ENV=development
-
 flask run
 
+Then open your browser and visit:
+👉 http://127.0.0.1:5000/
